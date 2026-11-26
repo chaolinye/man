@@ -354,3 +354,5 @@ Pi 刻意不内置的功能，本身就是它设计理念的一部分。
 - ["Software Fundamentals Matter More Than Ever" — Matt Pocock](https://www.youtube.com/watch?v=v4F1gFy-hqg&t=580s)
 - [WeiXin iLink API: Bot](https://www.wechatbot.dev/en/protocol)
 - [Project Note Skill](https://github.com/a3lem/my-claude-plugins)
+- [The AI-native SDLC playbook](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)
+- [The AI-Native SDLC Playbook(中文版)](https://github.com/yibie/ai-native-sdlc-playbook/tree/main)

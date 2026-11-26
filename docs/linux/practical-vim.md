@@ -106,6 +106,14 @@ call plug#end()
 :colorscheme darcula
 ```
 
+### Windows Git Bash vim 中文乱码问题解决
+
+在 `~/.vimrc` 中增加一下配置
+
+```vim
+set fencs=utf-8,gbk,utf-16,utf-32,ucs-bom
+```
+
 ### 一个类IDE的缺省配置的 vim
 
 推荐组合：neovim + lazyvim
